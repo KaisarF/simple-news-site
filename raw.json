@@ -1,0 +1,45 @@
+{
+    "status": "ok",
+    "totalResults": 49,
+    "articles": [
+        {
+            "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Scharon Harding",
+            "title": "Corsair’s PC-dockable screen helped me monitor my PC components and news feeds - Ars Technica",
+            "description": "Corsair’s Xeneon Edge is the best at what it does but is software-dependent.",
+            "url": "https://arstechnica.com/gadgets/2025/08/corsairs-pc-dockable-screen-helped-me-monitor-my-pc-components-and-news-feeds/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2025/08/Corsair-Xeneon-Edge-1152x648.jpeg",
+            "publishedAt": "2025-08-27T14:08:31Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Emma Roth",
+            "title": "Google will now let everyone use its AI-powered video editor Vids - The Verge",
+            "description": "Google is widely launching a basic version of its Vids AI video editor. The free version comes without new AI features, including access to AI-generated avatars and an image-to-video tool.",
+            "url": "https://www.theverge.com/news/766557/google-vids-ai-avatar-gemini-image-to-video",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/google-vids-intro.png?quality=90&strip=all&crop=0%2C4.9631370872956%2C100%2C90.073725825409&w=1200",
+            "publishedAt": "2025-08-27T14:04:40Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe basic version doesnt come with new AI features rolling out today, like AI-generated avatars and an image-to-video tool.\r\nThe basic version doesnt come with n… [+3598 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Jim Norman",
+            "title": "Round Up: The Reviews Are In For Kirby And The Forgotten Land + Star-Crossed World On Switch 2 - Nintendo Life",
+            "description": "Star-crossed lovers",
+            "url": "https://www.nintendolife.com/news/2025/08/round-up-the-reviews-are-in-for-kirby-and-the-forgotten-land-plus-star-crossed-world-on-switch-2",
+            "urlToImage": "https://images.nintendolife.com/4f0778adde511/large.jpg",
+            "publishedAt": "2025-08-27T14:00:00Z",
+            "content": "Image: Nintendo\r\nNintendo's latest Switch 2 Edition release is almost here. Ahead of the catchily-titled Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star Crossed World *inhales* arrivi… [+3299 chars]"
+        }
+    ]
+}
